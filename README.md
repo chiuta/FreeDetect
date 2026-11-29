@@ -2,7 +2,7 @@
 
 **English** · [Română](README.ro.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · [Magyar](README.hu.md)
 
-**Version:** 2.3.3 · **Last updated:** 2026-11-22
+**Version:** 2.4.0 · **Last updated:** 2026-11-29
 
 **Status:** stable · **Offline:** needs internet for the citation generator, the DOI scan/check (Crossref, OpenLibrary, doi.org) and the external tools
 
@@ -30,6 +30,7 @@ The app does not do the checking itself: it is a catalog and a workflow aid. The
 - "Scan input text": finds the DOIs in the text and checks them with Crossref, to flag possibly invented references.
 - Interface in 15 languages (🌐 selector): English, Romanian, French, German, Spanish, Portuguese, Italian, Dutch, Polish, Russian, Arabic, Chinese, Japanese, Korean, Turkish.
 - Privacy/GDPR, cookies and imprint pages, Buy Me a Coffee links.
+- **Guide "How to read an AI-detection score" (2.4.0):** a collapsible panel under the warning, closed by default, with 7 steps (what the number means in that tool, text length and kind, language, several tools and an edited copy, which passages are flagged, other evidence, procedure) and a note that it gives general precautions, not a validated method. It stresses false positives and quotes no accuracy figures. 8 languages (the non-Romanian texts are AI-assisted translations, not reviewed by native speakers); the other interface languages show English.
 - **Warning about the reliability of AI detectors (2.1.0):** an open panel above the tool grid (8 languages) says that scores are estimates, not proof; that false positives are more frequent for non-native writers, formal/technical text and short texts, and that results for languages other than English (including Romanian) are even less reliable; and recommends not accusing anyone on a score alone (ask for drafts, version history, sources, an oral explanation; follow the institution's procedure). Sources: [Liang et al., "GPT detectors are biased against non-native English writers" (Patterns, 2023; arXiv:2304.02819)](https://arxiv.org/abs/2304.02819); [OpenAI withdrew its AI Text Classifier in July 2023 for low accuracy (Search Engine Land)](https://searchengineland.com/openai-ai-classifier-no-longer-available-429912).
 - **Online DOI check next to ISBN (2.1.0):** in the Reference check panel, "Check DOIs online" asks Crossref (and doi.org when Crossref does not know the DOI) for each DOI, on request: it reports DOIs that do not exist, DOIs registered elsewhere (e.g. DataCite - not treated as invented), titles that differ from the entry and different years. Only the DOIs are sent (max. 100 per run). The ISBN check stays local (check digit); a *valid DOI or ISBN still does not prove that the cited claim is in the source*.
 - "Scan input text" no longer calls a DOI registered outside Crossref (e.g. Zenodo/DataCite) "possibly invented".

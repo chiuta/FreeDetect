@@ -2,8 +2,8 @@
   "schema": 1,
   "slug": "freedetect",
   "name": "FreeDetect Hub — Free Anti-Plagiarism & AI Detection Tools",
-  "version": "2.3.3",
-  "updated": "2026-11-22",
+  "version": "2.4.0",
+  "updated": "2026-11-29",
   "description": "A curated directory of free plagiarism and AI-detection tools. Paste your text once, check it everywhere.",
   "egress": [
     {
@@ -36,8 +36,8 @@
   "storageKeys": [
     "freedetect.lang"
   ],
-  "sizeBytes": 1044195,
-  "sha256": "b1b43a9c6a0891433e58cf51c05f71c783ea664a67369806f42b712885ecf36f",
+  "sizeBytes": 1061008,
+  "sha256": "09b3d8c4ff180582b0336d88bfd85a09a8b6d24904cae5be04fb18c1277daff5",
   "csp": {
     "present": true,
     "directives": {

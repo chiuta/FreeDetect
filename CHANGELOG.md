@@ -2,6 +2,11 @@
 
 Format: [SemVer](https://semver.org/lang/ro/) (MAJOR.MINOR.PATCH). Istoricul complet al versiunilor anterioare este în secțiunea „Istoric / Changelog” din [README.ro.md](README.ro.md).
 
+## 2.4.0 — 2026-11-29
+
+- Nou: ghidul „Cum citești un scor de detecție AI” (panou pliabil sub avertismentul despre detectoare, închis implicit): 7 pași (ce înseamnă numărul în acel instrument, lungimea și felul textului, limba, mai multe instrumente și o copie editată, ce pasaje sunt marcate, alte dovezi, procedură) și o notă că ghidul dă precauții generale, nu o metodă validată. Accentuează fals-pozitivele: texte scurte, formale, tehnice, de la vorbitori non-nativi și în alte limbi decât engleza, inclusiv româna. Nu conține cifre de acuratețe. Texte în 8 limbi (cele neromâne, traduse asistat de AI, nerevizuite de vorbitori nativi); celelalte limbi ale interfeței afișează engleza.
+- Test nou: `tests/guide.test.mjs` (24 de verificări: 8 limbi, rezervă pe engleză, trimiterea la butonul „Scanează textul”, 0 cereri de rețea).
+
 ## 2.3.3 — 2026-11-19
 
 - `<meta charset>` este acum primul element din `<head>`, în primii 1024 de octeți, cum cere specificația HTML; înainte îl depărta un comentariu-banner de câțiva KB, deci declarația codificării era în afara ferestrei pe care browserele o citesc înainte de analiză (constatat de analiza statică din 19 noiembrie 2026; nu s-a observat o afișare greșită în Chrome)
