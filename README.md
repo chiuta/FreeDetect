@@ -79,7 +79,7 @@ Download the repository (the `index.html` file and the `vendor/` directory) and 
 
 ## License
 
-MIT, according to the app header — see the LICENSE file. Note: the `vendor/` directory contains third-party libraries with their own licenses, which are not covered by the MIT license — `pdfjs/` (Mozilla pdf.js 3.x, Apache-2.0, according to the file header) and `mammoth.browser.min.js` (mammoth.js, BSD-2-Clause according to the source project; the license text is not included in the file). Details in [NOTICE.md](NOTICE.md).
+Apache-2.0, according to the app header — see the LICENSE file. Note: the `vendor/` directory contains third-party libraries with their own licenses, which are not covered by the Apache-2.0 license — `pdfjs/` (Mozilla pdf.js 3.x, Apache-2.0, according to the file header) and `mammoth.browser.min.js` (mammoth.js, BSD-2-Clause according to the source project; the license text is not included in the file). Details in [NOTICE.md](NOTICE.md).
 
 ## Author
 

@@ -70,7 +70,7 @@ Téléchargez le dépôt (le fichier `index.html` et le répertoire `vendor/`) e
 
 ## Licence
 
-MIT, selon l'en-tête de l'application — voir le fichier LICENSE. Attention : le répertoire `vendor/` contient des bibliothèques tierces avec leurs propres licences, qui ne sont pas couvertes par la licence MIT — `pdfjs/` (Mozilla pdf.js 3.x, Apache-2.0, selon l'en-tête du fichier) et `mammoth.browser.min.js` (mammoth.js, BSD-2-Clause selon le projet source ; le texte de la licence n'est pas inclus dans le fichier). Détails dans [NOTICE.md](NOTICE.md).
+Apache-2.0, selon l'en-tête de l'application — voir le fichier LICENSE. Attention : le répertoire `vendor/` contient des bibliothèques tierces avec leurs propres licences, qui ne sont pas couvertes par la licence Apache-2.0 — `pdfjs/` (Mozilla pdf.js 3.x, Apache-2.0, selon l'en-tête du fichier) et `mammoth.browser.min.js` (mammoth.js, BSD-2-Clause selon le projet source ; le texte de la licence n'est pas inclus dans le fichier). Détails dans [NOTICE.md](NOTICE.md).
 
 ## Auteur
 

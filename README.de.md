@@ -70,7 +70,7 @@ Lade das Repository herunter (die Datei `index.html` und das Verzeichnis `vendor
 
 ## Lizenz
 
-MIT, gemäß dem Header der App — siehe die Datei LICENSE. Achtung: Das Verzeichnis `vendor/` enthält Drittanbieter-Bibliotheken mit eigenen Lizenzen, die nicht von der MIT-Lizenz abgedeckt sind — `pdfjs/` (Mozilla pdf.js 3.x, Apache-2.0, gemäß dem Dateiheader) und `mammoth.browser.min.js` (mammoth.js, BSD-2-Clause gemäß dem Quellprojekt; der Lizenztext ist nicht in der Datei enthalten). Einzelheiten in [NOTICE.md](NOTICE.md).
+Apache-2.0, gemäß dem Header der App — siehe die Datei LICENSE. Achtung: Das Verzeichnis `vendor/` enthält Drittanbieter-Bibliotheken mit eigenen Lizenzen, die nicht von der Apache-2.0-Lizenz abgedeckt sind — `pdfjs/` (Mozilla pdf.js 3.x, Apache-2.0, gemäß dem Dateiheader) und `mammoth.browser.min.js` (mammoth.js, BSD-2-Clause gemäß dem Quellprojekt; der Lizenztext ist nicht in der Datei enthalten). Einzelheiten in [NOTICE.md](NOTICE.md).
 
 ## Autor
 

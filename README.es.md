@@ -70,7 +70,7 @@ Descarga el repositorio (el archivo `index.html` y el directorio `vendor/`) y ab
 
 ## Licencia
 
-MIT, según la cabecera de la aplicación — véase el archivo LICENSE. Atención: el directorio `vendor/` contiene bibliotecas de terceros con sus propias licencias, que no quedan cubiertas por la licencia MIT — `pdfjs/` (Mozilla pdf.js 3.x, Apache-2.0, según la cabecera del archivo) y `mammoth.browser.min.js` (mammoth.js, BSD-2-Clause según el proyecto de origen; el texto de la licencia no está incluido en el archivo). Detalles en [NOTICE.md](NOTICE.md).
+Apache-2.0, según la cabecera de la aplicación — véase el archivo LICENSE. Atención: el directorio `vendor/` contiene bibliotecas de terceros con sus propias licencias, que no quedan cubiertas por la licencia Apache-2.0 — `pdfjs/` (Mozilla pdf.js 3.x, Apache-2.0, según la cabecera del archivo) y `mammoth.browser.min.js` (mammoth.js, BSD-2-Clause según el proyecto de origen; el texto de la licencia no está incluido en el archivo). Detalles en [NOTICE.md](NOTICE.md).
 
 ## Autor
 

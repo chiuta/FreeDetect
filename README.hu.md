@@ -70,7 +70,7 @@ Töltsd le a tárolót (az `index.html` fájlt és a `vendor/` könyvtárat), é
 
 ## Licenc
 
-MIT, az alkalmazás fejléce szerint — lásd a LICENSE fájlt. Figyelem: a `vendor/` könyvtár harmadik féltől származó, saját licenccel rendelkező könyvtárakat tartalmaz, amelyekre az MIT licenc nem terjed ki — `pdfjs/` (Mozilla pdf.js 3.x, Apache-2.0, a fájl fejléce szerint) és `mammoth.browser.min.js` (mammoth.js, BSD-2-Clause a forrásprojekt szerint; a licencszöveg nincs a fájlban). Részletek a [NOTICE.md](NOTICE.md) fájlban.
+Apache-2.0, az alkalmazás fejléce szerint — lásd a LICENSE fájlt. Figyelem: a `vendor/` könyvtár harmadik féltől származó, saját licenccel rendelkező könyvtárakat tartalmaz, amelyekre az Apache-2.0 licenc nem terjed ki — `pdfjs/` (Mozilla pdf.js 3.x, Apache-2.0, a fájl fejléce szerint) és `mammoth.browser.min.js` (mammoth.js, BSD-2-Clause a forrásprojekt szerint; a licencszöveg nincs a fájlban). Részletek a [NOTICE.md](NOTICE.md) fájlban.
 
 ## Szerző
 
