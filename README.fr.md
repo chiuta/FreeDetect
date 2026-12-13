@@ -2,6 +2,9 @@
 
 [English](README.md) · [Română](README.ro.md) · **Français** · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · [Magyar](README.hu.md)
 
+<!-- p0-notice -->
+> **Remarque:** FreeDetect ne détecte pas lui-même le plagiat ni le texte écrit par une IA. C'est un catalogue de liens vers des outils externes, plus quelques utilitaires locaux (profil statistique, vérification de bibliographie et de DOI). Les résultats des détecteurs ne sont pas fiables : ne les utilisez jamais seuls pour accuser quelqu'un (les faux positifs sont plus fréquents chez les locuteurs non natifs, pour les textes formels et les langues autres que l'anglais). Coller un texte dans un outil externe l'envoie à ce tiers.
+
 **Version :** 2.3.4 · **Dernière mise à jour :** 2026-11-30
 
 **Statut:** stable · **Offline:** nécessite Internet pour le générateur de citations, l'analyse/vérification des DOI (Crossref, OpenLibrary, doi.org) et les outils externes

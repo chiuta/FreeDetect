@@ -2,11 +2,14 @@
 
 [English](README.md) · **Română** · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · [Magyar](README.hu.md)
 
+<!-- p0-notice -->
+> **Notă:** FreeDetect nu detectează el însuși plagiatul sau textul scris de AI. Este un catalog de linkuri către instrumente externe, plus câteva utilitare locale (profil statistic, verificare de bibliografie și DOI). Rezultatele detectoarelor sunt nefiabile: nu le folosi niciodată singure pentru a acuza pe cineva (fals-pozitivele sunt mai frecvente la vorbitori non-nativi, texte formale și limbi altele decât engleza). Dacă lipești textul într-un instrument extern, el ajunge la acel terț.
+
 **Versiune:** 2.3.4 · **Ultima actualizare:** 2026-11-30
 
 **Stare:** stabil · **Offline:** cere internet pentru generatorul de citări, scanarea și verificarea DOI (Crossref, OpenLibrary, doi.org) și instrumentele externe
 
-Un panou unic pentru 42 de instrumente gratuite de detectare a plagiatului și a textului generat de AI, plus generator de citări.
+Un catalog de linkuri către 42 de instrumente externe de verificare a plagiatului și a textului generat de AI, plus generator de citări și câteva utilitare locale. **FreeDetect nu detectează el însuși plagiatul sau textul scris de AI.**
 
 **Live:** https://chiuta.github.io/FreeDetect/
 

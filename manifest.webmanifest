@@ -1,7 +1,7 @@
 {
   "name": "FreeDetect Hub",
   "short_name": "FreeDetect",
-  "description": "A curated directory of free plagiarism and AI-detection tools. Paste your text once, check it everywhere.",
+  "description": "A catalogue of links to external plagiarism and AI-text checking tools. It does not detect anything itself.",
   "id": "./",
   "start_url": "./",
   "scope": "./",

@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "slug": "freedetect",
-  "name": "FreeDetect Hub — Free Anti-Plagiarism & AI Detection Tools",
+  "name": "FreeDetect Hub — catalogue of links to external text-checking tools",
   "version": "2.3.4",
   "updated": "2026-11-30",
-  "description": "A curated directory of free plagiarism and AI-detection tools. Paste your text once, check it everywhere.",
+  "description": "A catalogue of links to external plagiarism and AI-text checking tools, plus a few local utilities. It does not detect anything itself; detector results are unreliable.",
   "egress": [
     {
       "host": "api.crossref.org",
@@ -36,8 +36,8 @@
   "storageKeys": [
     "freedetect.lang"
   ],
-  "sizeBytes": 1066075,
-  "sha256": "af15bfc6729269166b63961e3cf8948facb3a1605fb92002ec6bbf5691798030",
+  "sizeBytes": 1071242,
+  "sha256": "9103f95cab3afd61f66c1368c569079a7e3bc632d8dfa9fffbeb89422f276a65",
   "csp": {
     "present": true,
     "directives": {
