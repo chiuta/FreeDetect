@@ -1,6 +1,6 @@
 # FreeDetect Hub
 
-[English](README.md) · **Română** · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · [Magyar](README.hu.md)
+[English](README.md) · **Română** · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · [Magyar](README.hu.md) · [Українська](README.uk.md) · [Romani čhib](README.rmy.md) · [Türkçe](README.tr.md) · [Qırımtatarca](README.crh.md) · [Русский](README.ru.md) · [Српски](README.sr.md) · [Slovenčina](README.sk.md) · [Български](README.bg.md) · [Hrvatski](README.hr.md) · [Ελληνικά](README.el.md) · [ייִדיש](README.yi.md) · [Čeština](README.cs.md) · [Polski](README.pl.md) · [Հայերեն](README.hy.md) · [Русиньскый язык](README.rue.md) · [Shqip](README.sq.md) · [Македонски](README.mk.md) · [Esperanto](README.eo.md) · [Latina](README.la.md)
 
 <!-- p0-notice -->
 > **Notă:** FreeDetect nu detectează el însuși plagiatul sau textul scris de AI. Este un catalog de linkuri către instrumente externe, plus câteva utilitare locale (profil statistic, verificare de bibliografie și DOI). Rezultatele detectoarelor sunt nefiabile: nu le folosi niciodată singure pentru a acuza pe cineva (fals-pozitivele sunt mai frecvente la vorbitori non-nativi, texte formale și limbi altele decât engleza). Dacă lipești textul într-un instrument extern, el ajunge la acel terț.
