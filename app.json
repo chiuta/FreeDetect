@@ -36,8 +36,8 @@
   "storageKeys": [
     "freedetect.lang"
   ],
-  "sizeBytes": 1102360,
-  "sha256": "7dc456e55af043d46fe5599b29e36796db3d7318b1746d30dcf9513dd1df6c38",
+  "sizeBytes": 1103961,
+  "sha256": "c794e939d6b1ee2795537aabf1a57ab3d420ce8dc671c2d31673509a5ee1bed9",
   "csp": {
     "present": true,
     "directives": {
