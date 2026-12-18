@@ -36,8 +36,8 @@
   "storageKeys": [
     "freedetect.lang"
   ],
-  "sizeBytes": 1071242,
-  "sha256": "9103f95cab3afd61f66c1368c569079a7e3bc632d8dfa9fffbeb89422f276a65",
+  "sizeBytes": 1102360,
+  "sha256": "7dc456e55af043d46fe5599b29e36796db3d7318b1746d30dcf9513dd1df6c38",
   "csp": {
     "present": true,
     "directives": {
@@ -81,6 +81,7 @@
       "share",
       "ux",
       "label",
+      "quality",
       "bundle",
       "qr",
       "p2p",
@@ -92,7 +93,7 @@
     ]
   },
   "kit": {
-    "version": "1.8.2",
+    "version": "1.8.3",
     "modules": [
       "core",
       "store",
@@ -103,6 +104,7 @@
       "share",
       "ux",
       "label",
+      "quality",
       "bundle",
       "qr",
       "p2p",
@@ -113,5 +115,16 @@
       "search"
     ]
   },
-  "selfSerializing": false
+  "selfSerializing": false,
+  "quality": {
+    "scores": {
+      "perf": 56,
+      "a11y": 100,
+      "bp": 100,
+      "seo": 100
+    },
+    "date": "2026-12-18",
+    "tool": "Lighthouse 12.8.2",
+    "note": "emulare mobil, rețea 4G încetinită, server local fără compresie"
+  }
 }
