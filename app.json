@@ -36,13 +36,13 @@
   "storageKeys": [
     "freedetect.lang"
   ],
-  "sizeBytes": 1105296,
-  "sha256": "e11aeae68884b50e9b7049ff462efffe2e4b219e339d0b0df7fb655b9271e73d",
+  "sizeBytes": 1107734,
+  "sha256": "d5e17543bfce181a84890629ff4c44af2a07ea1880d969a18cb9db878bbf2602",
   "csp": {
     "present": true,
     "directives": {
       "default-src": "'self'",
-      "script-src": "'self' sha256×10",
+      "script-src": "'self' sha256×11",
       "style-src": "'self' 'unsafe-inline'",
       "img-src": "'self' data: blob:",
       "connect-src": "'self' https://api.crossref.org https://openlibrary.org https://doi.org",
