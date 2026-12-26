@@ -5,7 +5,7 @@
 <!-- p0-notice -->
 > **Note:** FreeDetect does not detect plagiarism or AI-written text itself. It is a catalogue of links to external tools, plus a few local utilities (statistical profile, bibliography and DOI check). Detector results are unreliable: never use one alone to accuse anyone (false positives are more frequent for non-native speakers, formal texts and languages other than English). Pasting text into an external tool sends it to that third party.
 
-**Version:** 2.3.4 · **Last updated:** 2026-11-30
+**Version:** 2.4.0 · **Last updated:** 2026-12-26
 
 **Status:** stable · **Offline:** needs internet for the citation generator, the DOI scan/check (Crossref, OpenLibrary, doi.org) and the external tools
 

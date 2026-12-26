@@ -5,7 +5,7 @@
 <!-- p0-notice -->
 > **Nota:** FreeDetect non rileva da sé il plagio né il testo scritto da un'IA. È un catalogo di link a strumenti esterni, più alcune utilità locali (profilo statistico, verifica di bibliografia e DOI). I risultati dei rilevatori non sono affidabili: non usarli mai da soli per accusare qualcuno (i falsi positivi sono più frequenti per i non madrelingua, i testi formali e le lingue diverse dall'inglese). Incollare un testo in uno strumento esterno lo invia a quella terza parte.
 
-**Versione:** 2.3.4 · **Ultimo aggiornamento:** 2026-11-30
+**Versione:** 2.4.0 · **Ultimo aggiornamento:** 2026-12-26
 
 **Stato:** stabile · **Offline:** richiede Internet per il generatore di citazioni, la scansione/verifica dei DOI (Crossref, OpenLibrary, doi.org) e gli strumenti esterni
 

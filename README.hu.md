@@ -5,7 +5,7 @@
 <!-- p0-notice -->
 > **Megjegyzés:** A FreeDetect maga nem ismeri fel a plágiumot vagy az MI által írt szöveget. Külső eszközökre mutató hivatkozások katalógusa, néhány helyi segédeszközzel (statisztikai profil, irodalomjegyzék- és DOI-ellenőrzés). Az észlelők eredményei megbízhatatlanok: soha ne használja őket egyedül valaki megvádolására (a téves riasztás gyakoribb nem anyanyelvi beszélőknél, formális szövegeknél és az angoltól eltérő nyelveken). Ha szöveget illeszt be egy külső eszközbe, azt az a harmadik fél kapja meg.
 
-**Verzió:** 2.3.4 · **Utolsó frissítés:** 2026-11-30
+**Verzió:** 2.4.0 · **Utolsó frissítés:** 2026-12-26
 
 **Állapot:** stabil · **Offline:** internet szükséges ehhez: az idézetgenerátorhoz, a DOI-ellenőrzéshez (Crossref, OpenLibrary, doi.org) és a külső eszközökhöz
 

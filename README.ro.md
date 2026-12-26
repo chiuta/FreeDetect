@@ -5,7 +5,7 @@
 <!-- p0-notice -->
 > **Notă:** FreeDetect nu detectează el însuși plagiatul sau textul scris de AI. Este un catalog de linkuri către instrumente externe, plus câteva utilitare locale (profil statistic, verificare de bibliografie și DOI). Rezultatele detectoarelor sunt nefiabile: nu le folosi niciodată singure pentru a acuza pe cineva (fals-pozitivele sunt mai frecvente la vorbitori non-nativi, texte formale și limbi altele decât engleza). Dacă lipești textul într-un instrument extern, el ajunge la acel terț.
 
-**Versiune:** 2.3.4 · **Ultima actualizare:** 2026-11-30
+**Versiune:** 2.4.0 · **Ultima actualizare:** 2026-12-26
 
 **Stare:** stabil · **Offline:** cere internet pentru generatorul de citări, scanarea și verificarea DOI (Crossref, OpenLibrary, doi.org) și instrumentele externe
 

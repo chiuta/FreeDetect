@@ -2,8 +2,8 @@
   "schema": 1,
   "slug": "freedetect",
   "name": "FreeDetect Hub — catalogue of links to external text-checking tools",
-  "version": "2.3.4",
-  "updated": "2026-11-30",
+  "version": "2.4.0",
+  "updated": "2026-12-26",
   "description": "A catalogue of links to external plagiarism and AI-text checking tools, plus a few local utilities. It does not detect anything itself; detector results are unreliable.",
   "egress": [
     {
@@ -36,8 +36,8 @@
   "storageKeys": [
     "freedetect.lang"
   ],
-  "sizeBytes": 1112746,
-  "sha256": "a4e12372a39f132f8816296c7c1292b08012ed88d5df0f378bd6e118d7b0e291",
+  "sizeBytes": 1113425,
+  "sha256": "2862fb592ccc8255b9c397a8b102252fe8e54d795fcabbfe5a8fa546a94f4cf0",
   "csp": {
     "present": true,
     "directives": {

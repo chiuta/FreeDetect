@@ -5,7 +5,7 @@
 <!-- p0-notice -->
 > **Hinweis:** FreeDetect erkennt Plagiate oder KI-geschriebene Texte nicht selbst. Es ist ein Katalog von Links zu externen Werkzeugen plus einigen lokalen Hilfsmitteln (statistisches Profil, Prüfung von Literaturverzeichnis und DOI). Die Ergebnisse der Detektoren sind unzuverlässig: Nutzen Sie sie nie allein, um jemanden zu beschuldigen (Fehlalarme sind häufiger bei Nicht-Muttersprachlern, formalen Texten und anderen Sprachen als Englisch). Wer Text in ein externes Werkzeug einfügt, sendet ihn an diesen Dritten.
 
-**Version:** 2.3.4 · **Zuletzt aktualisiert:** 2026-11-30
+**Version:** 2.4.0 · **Zuletzt aktualisiert:** 2026-12-26
 
 **Status:** stabil · **Offline:** braucht Internet für den Zitationsgenerator, die DOI-Prüfung (Crossref, OpenLibrary, doi.org) und die externen Werkzeuge
 
